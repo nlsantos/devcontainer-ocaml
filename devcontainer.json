@@ -1,0 +1,8 @@
+{
+  "name": "OCaml devcontainer",
+  "image": "docker.io/ocaml/opam",
+  "containerEnv": {
+    "HISTFILE": "${containerWorkspaceFolder}/.histfile"
+  },
+  "mounts": ["source=opam-cache,target=/home/opam/.opam,type=volume"]
+}
